@@ -20,7 +20,7 @@ dependencies = [
     "pygame>=2.6.1",
     "python-dotenv>=1.2.2",
     "setuptools==81.0.0",
-    "sqladmin>=0.23.0",
+    "sqladmin>=0.25.1",
     "stable-baselines3>=2.7.1",
     "swig>=4.4.1",
     "tensorboard==2.20.0",
