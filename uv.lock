@@ -436,7 +436,7 @@ requires-dist = [
     { name = "pygame", specifier = ">=2.6.1" },
     { name = "python-dotenv", specifier = ">=1.2.2" },
     { name = "setuptools", specifier = "==81.0.0" },
-    { name = "sqladmin", specifier = ">=0.23.0" },
+    { name = "sqladmin", specifier = ">=0.25.1" },
     { name = "stable-baselines3", specifier = ">=2.7.1" },
     { name = "swig", specifier = ">=4.4.1" },
     { name = "tensorboard", specifier = "==2.20.0" },
@@ -1830,7 +1830,7 @@ wheels = [
 
 [[package]]
 name = "sqladmin"
-version = "0.23.0"
+version = "0.25.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "jinja2" },
@@ -1839,9 +1839,9 @@ dependencies = [
     { name = "starlette" },
     { name = "wtforms" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/9d/4e/c05e73c207865f76331ee306e69c468a81eb5e104486d704a377230912ff/sqladmin-0.23.0.tar.gz", hash = "sha256:62339022dbf2f5d7323a6b6b548d2daa9ea2f98fc675b238ac7af088f1d530d2", size = 1437285, upload-time = "2026-02-04T08:15:29.647Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/a7/62/619ce55244760e500065ac9a6a7da6d53664825318fbdf3b7f91df3a010b/sqladmin-0.25.1.tar.gz", hash = "sha256:76b95c4a8bf7e7cbe2cd7451053d2f0023e7c4be0efd15687d647597b47aeb4f", size = 1440455, upload-time = "2026-05-16T11:59:35.373Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/9b/76/640953262e86ce6903db8f7005b8ff681ee232cfc90242cce3ece081ecda/sqladmin-0.23.0-py3-none-any.whl", hash = "sha256:d8f3a837bb7e6759f9c4069102190182b070ba2c63480a5eaa95c9b8f46ad4c5", size = 1450678, upload-time = "2026-02-04T08:15:31.489Z" },
+    { url = "https://files.pythonhosted.org/packages/0d/f6/0e1a39f1ddc46187e8513077f908e29e4b5ea105c393adc96156db8f2b7c/sqladmin-0.25.1-py3-none-any.whl", hash = "sha256:6ee6dae1b356820e91b1940322ac7fde4c0ea5ff0774b32796be98601c7247df", size = 1456028, upload-time = "2026-05-16T11:59:33.69Z" },
 ]
 
 [[package]]
